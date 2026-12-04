@@ -1,0 +1,9 @@
+0000001 The_Sisters Psychology Claire_Douglas N/A 2
+0000002 Local_Girl_Missing Psychology Claire_Douglas N/A 2
+0000003 Last_Seen_Alive Psychology Claire_Douglas N/A 5
+0000004 The_Text Psychology Claire_Douglas N/A 2
+0000005 Do_Not_Disturb Psychology Claire_Douglas N/A 3
+0000006 Magul_Gedara Short_Story M_Wickramasinghe Sarasavi_Books 0
+0000007 Hath_Pana Juvenile_Fiction K_Munidasa Sarasavi_Books 4
+0000008 Rich_dad_Poor_dad Finance N\A N\A 2
+0000009 example_book exampl_category default_auther default_publisher 5

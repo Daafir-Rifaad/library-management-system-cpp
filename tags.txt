@@ -1,0 +1,27 @@
+//for functions = snake_case
+//for const = ALL_CAPS 
+//for variables = snake_case
+//for structurs = PascalCase
+//for fstream = iHungarianCase
+// rFile = read 
+// wFile = write 
+
+seperator template 
+
+/*******************************************
+ *            FUNCTION NAME                *
+ *******************************************/
+
+#include<iostream>
+#include<stdio.h> // header usage
+#include<fstream> // file handling 
+#include<string> // string manipulation 
+#include<sstream> // string manipulation 
+#include<iomanip> // string manipulation 
+#include<limits> // data type limitter 
+#include<cstdio> // to remove files 
+#include<cstdlib> // for system()
+#include<cctype> // to use toupper without any issues 
+#include<chrono> //for date calculation
+
+g++ -std=c++20 *.cpp -o Main
